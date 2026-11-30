@@ -17,28 +17,37 @@ Free XMLTV EPGs for Indian IPTV & OTT providers.
 
 ---
 
-## 📊 Available EPG Sources
+## 📊 EPG Status
 
-| Provider | Format | Direct URL (XML.GZ) |
-|----------|:------:|---------------------|
-| **All-In-One (Combined)** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/allinone.xml.gz) |
-| **Airtel** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/Airtelepg.xml.gz) |
-| **Dish TV** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/dishtvEPG.xml.gz) |
-| **GTPL** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/GTPL.xml.gz) |
-| **JioTV** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/jio.xml.gz) |
-| **Sun NXT** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/sunnxt.xml.gz) |
-| **Tata Play** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/tata.xml.gz) |
-| **Tata Play (7-Day V2)** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/tata7dayV2.xml.gz) |
-| **ZEE5** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/Zee5.xml.gz) |
+<!-- EPG_STATUS_START -->
+| Provider | Last Updated | Size (GZ) | Status | XML.GZ |
+|----------|--------------|-----------|:------:|--------|
+| **All-In-One (Combined)** | 1h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/allinone.xml.gz) |
+| **Airtel** | 1h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Airtelepg.xml.gz) |
+| **Dish TV** | 2h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/dishtvEPG.xml.gz) |
+| **GTPL** | 2h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/GTPL.xml.gz) |
+| **JioTV** | 1h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/jio.xml.gz) |
+| **Sun NXT** | 3h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/sunnxt.xml.gz) |
+| **Tata Play** | 25h ago | — | 🔴 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata.xml.gz) |
+| **Tata Play (7-Day V2)** | 1h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata7dayV2.xml.gz) |
+| **ZEE5** | 2h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Zee5.xml.gz) |
 
-> 💡 **Tip:** Right-click on any **Download / Link** above and select **Copy link address** to paste directly into your IPTV player.
+_Status last checked: 2026-11-30 05:58 UTC_
+<!-- EPG_STATUS_END -->
+
+**Status Legend**
+
+* 🟢 Updated within the last 24 hours
+* 🔴 Older than 24 hours (Outdated)
+
+> 💡 **Tip:** Right-click on any **GZ** link above and select **Copy link address** to paste directly into your IPTV player.
 
 ---
 
 ## ✨ Features
 
 * 📺 **XMLTV Compliant** — Works seamlessly with standard IPTV guide parsers
-* 🔄 **Regularly Updated** — Fresh program schedules for major Indian providers
+* 🔄 **Updated Automatically** — Fresh program schedules via GitHub Actions
 * 📦 **Compressed `.xml.gz` Format** — Faster downloads and lower bandwidth usage
 * 🧩 **All-in-One Option** — Single merged file (`allinone.xml.gz`) or individual provider guides
 * 📱 **Universal Compatibility** — Supported across Android TV, mobile, and desktop media servers
