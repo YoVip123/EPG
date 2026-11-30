@@ -112,8 +112,3 @@ Licensed under the MIT License.
 ⭐ If this project helps you, consider giving it a star!
 Made with ❤️ by **YoVip123**
 </div>
-```
-
-*(Note: I've kept the `<!-- EPG_STATUS_START -->` and `<!-- EPG_STATUS_END -->` comment markers intact with sample times and file sizes so if you use a GitHub Action script to auto-update the README, it will overwrite that exact block dynamically. Let me know if you also want the Python/GitHub Action script to auto-update those timestamps and sizes!)*
-
-```
