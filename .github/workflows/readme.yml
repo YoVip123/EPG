@@ -1,0 +1,41 @@
+name: Update EPG Status in README
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '*.xml.gz'
+      - 'MAINPY/readme.py'
+  schedule:
+    # Runs every hour to keep "time ago" and 🔴 outdated status accurate
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          # Required so git log can read exact last-modified timestamps for every file
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Update README status table
+        run: python MAINPY/readme.py
+
+      - name: Commit and push updated README
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update EPG status and timestamps [skip ci]" && git push)
