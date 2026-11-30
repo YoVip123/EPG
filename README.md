@@ -1,0 +1,76 @@
+<div align="center">
+
+# 📺 IPTV EPG
+
+### Automatically Updated XMLTV Electronic Program Guides
+
+Reliable • Lightweight • XMLTV Compatible
+
+![GitHub License](https://img.shields.io/github/license/YoVip123/EPG?style=for-the-badge)
+![GitHub Last Commit](https://img.shields.io/github/last-commit/YoVip123/EPG?style=for-the-badge)
+![GitHub Repo Size](https://img.shields.io/github/repo-size/YoVip123/EPG?style=for-the-badge)
+![GitHub Stars](https://img.shields.io/github/stars/YoVip123/EPG?style=for-the-badge)
+
+Free XMLTV EPGs for Indian IPTV & OTT providers.
+
+</div>
+
+---
+
+## 📊 Available EPG Sources
+
+| Provider | Format | Direct URL (XML.GZ) |
+|----------|:------:|---------------------|
+| **All-In-One (Combined)** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/allinone.xml.gz) |
+| **Airtel** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/Airtelepg.xml.gz) |
+| **Dish TV** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/dishtvEPG.xml.gz) |
+| **GTPL** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/GTPL.xml.gz) |
+| **JioTV** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/jio.xml.gz) |
+| **Sun NXT** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/sunnxt.xml.gz) |
+| **Tata Play** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/tata.xml.gz) |
+| **Tata Play (7-Day V2)** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/tata7dayV2.xml.gz) |
+| **ZEE5** | `XML.GZ` | [Download / Link](https://raw.githubusercontent.com/YoVip123/EPG/main/Zee5.xml.gz) |
+
+> 💡 **Tip:** Right-click on any **Download / Link** above and select **Copy link address** to paste directly into your IPTV player.
+
+---
+
+## ✨ Features
+
+* 📺 **XMLTV Compliant** — Works seamlessly with standard IPTV guide parsers
+* 🔄 **Regularly Updated** — Fresh program schedules for major Indian providers
+* 📦 **Compressed `.xml.gz` Format** — Faster downloads and lower bandwidth usage
+* 🧩 **All-in-One Option** — Single merged file (`allinone.xml.gz`) or individual provider guides
+* 📱 **Universal Compatibility** — Supported across Android TV, mobile, and desktop media servers
+
+---
+
+## 📱 Compatible Applications
+
+* TiviMate
+* OTT Navigator
+* IPTV Smarters Pro
+* Sparkle TV
+* Kodi
+* Jellyfin
+* Emby
+* Plex
+* VLC
+
+---
+
+## 📁 Repository Structure
+
+All compressed EPG files are located directly in the root directory of the repository:
+
+```text
+EPG/
+├── allinone.xml.gz
+├── Airtelepg.xml.gz
+├── dishtvEPG.xml.gz
+├── GTPL.xml.gz
+├── jio.xml.gz
+├── sunnxt.xml.gz
+├── tata.xml.gz
+├── tata7dayV2.xml.gz
+└── Zee5.xml.gz
