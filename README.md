@@ -1,3 +1,4 @@
+```markdown
 <div align="center">
 
 # 📺 IPTV EPG
@@ -22,17 +23,17 @@ Free XMLTV EPGs for Indian IPTV & OTT providers.
 <!-- EPG_STATUS_START -->
 | Provider | Last Updated | Size (GZ) | Status | XML.GZ |
 |----------|--------------|-----------|:------:|--------|
-| **All-In-One (Combined)** | 1h ago | 28.8 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/allinone.xml.gz) |
-| **Airtel** | 1h ago | 4.4 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Airtelepg.xml.gz) |
-| **Dish TV** | 1h ago | 1.3 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/dishtvEPG.xml.gz) |
-| **GTPL** | 1h ago | 4.1 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/GTPL.xml.gz) |
-| **JioTV** | 59m ago | 12.6 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/jio.xml.gz) |
-| **Sun NXT** | 35m ago | 112 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/sunnxt.xml.gz) |
-| **Tata Play** | 1h ago | 7.3 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata.xml.gz) |
-| **Tata Play (7-Day V2)** | 1h ago | 109 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata7dayV2.xml.gz) |
-| **ZEE5** | 1h ago | 2.7 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Zee5.xml.gz) |
+| **All-In-One (Combined)** | 1h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/allinone.xml.gz) |
+| **Airtel** | 1h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Airtelepg.xml.gz) |
+| **Dish TV** | 2h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/dishtvEPG.xml.gz) |
+| **GTPL** | 2h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/GTPL.xml.gz) |
+| **JioTV** | 1h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/jio.xml.gz) |
+| **Sun NXT** | 3h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/sunnxt.xml.gz) |
+| **Tata Play** | 25h ago | — | 🔴 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata.xml.gz) |
+| **Tata Play (7-Day V2)** | 1h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata7dayV2.xml.gz) |
+| **ZEE5** | 2h ago | — | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Zee5.xml.gz) |
 
-_Status last checked: 2026-11-30 06:09 UTC_
+_Status last checked: 2026-11-30 05:58 UTC_
 <!-- EPG_STATUS_END -->
 
 **Status Legend**
@@ -83,3 +84,36 @@ EPG/
 ├── tata.xml.gz
 ├── tata7dayV2.xml.gz
 └── Zee5.xml.gz
+
+```
+## 📋 Guide Information
+Depending on the provider, each guide includes:
+ * Programme titles & subtitles
+ * Show descriptions
+ * Genres / Categories
+ * Accurate start and end timestamps
+ * Audio languages
+ * Channel icons (where available)
+## ❓ FAQ
+### What is XMLTV?
+XMLTV is the standard XML-based format used by IPTV players and media servers to display Electronic Program Guide (EPG) schedules.
+### Which file should I use?
+ * Use **allinone.xml.gz** if your playlist mixes channels from multiple providers and you want a single EPG URL.
+ * Use **individual provider files** (e.g., tata7dayV2.xml.gz, jio.xml.gz) for faster loading if you only watch channels from specific networks.
+### Does this repository include IPTV playlists or streams?
+No. This repository provides EPG metadata only.
+## ⚠️ Disclaimer
+This repository distributes Electronic Program Guide (EPG) metadata only and does not host IPTV playlists, M3U links, live streams, DRM keys, or any video/audio content.
+## 🤝 Contributing
+Issues, suggestions, and pull requests are welcome.
+## 📜 License
+Licensed under the MIT License.
+<div align="center">
+⭐ If this project helps you, consider giving it a star!
+Made with ❤️ by **YoVip123**
+</div>
+```
+
+*(Note: I've kept the `<!-- EPG_STATUS_START -->` and `<!-- EPG_STATUS_END -->` comment markers intact with sample times and file sizes so if you use a GitHub Action script to auto-update the README, it will overwrite that exact block dynamically. Let me know if you also want the Python/GitHub Action script to auto-update those timestamps and sizes!)*
+
+```
