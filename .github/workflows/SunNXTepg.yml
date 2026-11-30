@@ -39,7 +39,7 @@ jobs:
         pip install --no-cache-dir requests pytz
 
     - name: Run Script
-      run: python -u gtplEPG.py
+      run: python -u SunNXTepg.py
 
     - name: Commit & Push Output
       run: |
