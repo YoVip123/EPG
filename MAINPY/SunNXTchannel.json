@@ -1,0 +1,310 @@
+[
+  {
+    "id": "194388",
+    "name": "Sun Bangla",
+    "logo": "https://sund-images.sunnxt.com/194388/1000x1000_SunBangla_194388_f458f92c-302f-46bd-a528-0463e12a3624.png",
+    "group": "Entertainment",
+    "language": "Bengali"
+  },
+  {
+    "id": "207724",
+    "name": "News9",
+    "logo": "https://sund-images.sunnxt.com/207724/1000x1000_News9_207724_496f7306-0833-48b2-95a9-e80160120e4f.png",
+    "group": "News",
+    "language": "English"
+  },
+  {
+    "id": "194387",
+    "name": "Sun Marathi",
+    "logo": "https://sund-images.sunnxt.com/194387/1000x1000_SunMarathi_194387_83f60b54-16e4-482a-bcfc-ccbadb4320c0.png",
+    "group": "Entertainment",
+    "language": "Marathi"
+  },
+  {
+    "id": "200731",
+    "name": "TV9 Bharatvarsh",
+    "logo": "https://sund-images.sunnxt.com/200731/1000x1000_TV9Bharatvarsh_200731_58b6c651-1ee6-4356-9c07-acb2df6cd9c1.png",
+    "group": "News",
+    "language": "Hindi"
+  },
+  {
+    "id": "194389",
+    "name": "Sun Neo HD",
+    "logo": "https://sund-images.sunnxt.com/194389/1000x1000_SunNeoHD_194389_6a797730-94d9-4f0e-96bb-10013d126b95.png",
+    "group": "Entertainment",
+    "language": "Hindi"
+  },
+  {
+    "id": "202222",
+    "name": "24 News",
+    "logo": "https://sund-images.sunnxt.com/202222/1000x1000_24News_202222_d63feca0-79ae-47ea-b75a-66c17d456f4c.png",
+    "group": "News",
+    "language": "Malayalam"
+  },
+  {
+    "id": "194398",
+    "name": "Sun Surya",
+    "logo": "https://sund-images.sunnxt.com/194398/1000x1000_SunSurya_194398_f62d9cbc-0fd2-4a49-9da4-1a0fe8521aaa.png",
+    "group": "Entertainment",
+    "language": "Malayalam"
+  },
+  {
+    "id": "193251",
+    "name": "Sun Surya Comedy",
+    "logo": "https://sund-images.sunnxt.com/193251/1000x1000_SunSuryaComedy_193251_5d6679fd-f686-4c3e-92de-344e8d1db303.png",
+    "group": "Comedy",
+    "language": "Malayalam"
+  },
+  {
+    "id": "194338",
+    "name": "Sun Surya Music",
+    "logo": "https://sund-images.sunnxt.com/194338/1000x1000_SunSuryaMusic_194338_8471cde0-1eb1-4345-87ca-70b85ddd060e.png",
+    "group": "Music",
+    "language": "Malayalam"
+  },
+  {
+    "id": "194385",
+    "name": "Sun Surya Movies",
+    "logo": "https://sund-images.sunnxt.com/194385/1000x1000_SunSuryaMovies_194385_3c94dec4-71fa-4107-9fcb-2dac5a090137.png",
+    "group": "Entertainment",
+    "language": "Malayalam"
+  },
+  {
+    "id": "194348",
+    "name": "Kochu TV",
+    "logo": "https://sund-images.sunnxt.com/194348/1000x1000_KochuTV_194348_4cc64626-3791-4238-83d3-6f4079892d6b.png",
+    "group": "Kids",
+    "language": "Malayalam"
+  },
+  {
+    "id": "194397",
+    "name": "Sun Surya HD",
+    "logo": "https://sund-images.sunnxt.com/194397/1000x1000_SunSuryaHD_194397_6eed3e2f-ca8c-42d2-a039-f98a0ba6dc50.png",
+    "group": "Entertainment",
+    "language": "Malayalam"
+  },
+  {
+    "id": "195489",
+    "name": "Sun Surya HD - Dolby Vision",
+    "logo": "https://sund-images.sunnxt.com/195489/1000x1000_SunSuryaHDDolbyVision_195489_25e1f0b9-6029-4433-8f47-cddced981a62.png",
+    "group": "Entertainment",
+    "language": "Malayalam"
+  },
+  {
+    "id": "194410",
+    "name": "Sun Music",
+    "logo": "https://sund-images.sunnxt.com/194410/1000x1000_SunMusic_194410_7b8559b8-0c96-4328-8a00-5969c6096312.png",
+    "group": "Music",
+    "language": "Tamil"
+  },
+  {
+    "id": "194409",
+    "name": "KTV",
+    "logo": "https://sund-images.sunnxt.com/194409/1000x1000_KTV_194409_88a4dedb-e48c-4115-afec-49500ff7155a.png",
+    "group": "Entertainment",
+    "language": "Tamil"
+  },
+  {
+    "id": "194408",
+    "name": "Sun TV",
+    "logo": "https://sund-images.sunnxt.com/194408/1000x1000_SunTV_194408_a54b0f81-2c2a-475f-ac37-794334397024.png",
+    "group": "Entertainment",
+    "language": "Tamil"
+  },
+  {
+    "id": "194390",
+    "name": "Chutti TV",
+    "logo": "https://sund-images.sunnxt.com/194390/1000x1000_ChuttiTV_194390_7e123a8b-46c6-4219-bb04-c40a08198d48.png",
+    "group": "Entertainment",
+    "language": "Tamil"
+  },
+  {
+    "id": "194407",
+    "name": "Adithya TV",
+    "logo": "https://sund-images.sunnxt.com/194407/1000x1000_AdithyaTV_194407_f1717d3d-1b5c-475f-9535-d31223844dc8.png",
+    "group": "Comedy",
+    "language": "Tamil"
+  },
+  {
+    "id": "194391",
+    "name": "Sun Life",
+    "logo": "https://sund-images.sunnxt.com/194391/1000x1000_SunLife_194391_7eae9e31-0509-459a-bcde-e39122e04b0e.png",
+    "group": "Entertainment",
+    "language": "Tamil"
+  },
+  {
+    "id": "194404",
+    "name": "Sun News",
+    "logo": "https://sund-images.sunnxt.com/194404/1000x1000_SunNews_194404_55fe3bd7-60df-4c35-bd1b-2b054bb43092.png",
+    "group": "News",
+    "language": "Tamil"
+  },
+  {
+    "id": "194406",
+    "name": "Sun Music HD",
+    "logo": "https://sund-images.sunnxt.com/194406/1000x1000_SunMusicHD_194406_a0c2fa26-6cbb-47ae-9ec3-75a27bcf3f6f.png",
+    "group": "Music",
+    "language": "Tamil"
+  },
+  {
+    "id": "194405",
+    "name": "KTV HD",
+    "logo": "https://sund-images.sunnxt.com/194405/1000x1000_KTVHD_194405_5df152f3-1e0b-4066-beef-de714fca1d90.png",
+    "group": "Entertainment",
+    "language": "Tamil"
+  },
+  {
+    "id": "194403",
+    "name": "Sun TV HD",
+    "logo": "https://sund-images.sunnxt.com/194403/1000x1000_SunTVHD_194403_c01c617d-d6fd-439a-a7f6-2a10c3d0d2af.png",
+    "group": "Entertainment",
+    "language": "Tamil"
+  },
+  {
+    "id": "195491",
+    "name": "Sun TV HD - Dolby Vision",
+    "logo": "https://sund-images.sunnxt.com/195491/1000x1000_SunTVHDDolbyVision_195491_4ce296b0-c6fb-424e-8711-e53b152e71ee.png",
+    "group": "Entertainment",
+    "language": "Tamil"
+  },
+  {
+    "id": "200729",
+    "name": "TV9 Telugu",
+    "logo": "https://sund-images.sunnxt.com/200729/1000x1000_TV9Telugu_200729_dee147ea-7b6a-45a4-bcd0-52682b143c78.png",
+    "group": "News",
+    "language": "Telugu"
+  },
+  {
+    "id": "194395",
+    "name": "Sun Gemini Music",
+    "logo": "https://sund-images.sunnxt.com/194395/1000x1000_SunGeminiMusic_194395_eb097e5d-aef2-4f2b-a04f-3c48760c6e96.png",
+    "group": "Music",
+    "language": "Telugu"
+  },
+  {
+    "id": "194384",
+    "name": "Sun Gemini Movies",
+    "logo": "https://sund-images.sunnxt.com/194384/1000x1000_SunGeminiMovies_194384_30137cdf-aa67-403e-a250-dd34f1bbe9ee.png",
+    "group": "Entertainment",
+    "language": "Telugu"
+  },
+  {
+    "id": "194396",
+    "name": "Sun Gemini",
+    "logo": "https://sund-images.sunnxt.com/194396/1000x1000_SunGemini_194396_22c18c1e-7eb9-4855-9c4e-12e109911559.png",
+    "group": "Entertainment",
+    "language": "Telugu"
+  },
+  {
+    "id": "194337",
+    "name": "Sun Gemini Life",
+    "logo": "https://sund-images.sunnxt.com/194337/1000x1000_SunGeminiLife_194337_da3df5d6-7223-474d-b97b-bf1f95118ed5.png",
+    "group": "Entertainment",
+    "language": "Telugu"
+  },
+  {
+    "id": "194346",
+    "name": "Kushi TV",
+    "logo": "https://sund-images.sunnxt.com/194346/1000x1000_KushiTV_194346_2ece3447-8b05-4ce7-b36f-15b34fe4bebc.png",
+    "group": "Kids",
+    "language": "Telugu"
+  },
+  {
+    "id": "194394",
+    "name": "Sun Gemini Comedy",
+    "logo": "https://sund-images.sunnxt.com/194394/1000x1000_SunGeminiComedy_194394_5ca715c6-c825-44ac-be1a-8e153b843308.png",
+    "group": "Comedy",
+    "language": "Telugu"
+  },
+  {
+    "id": "194393",
+    "name": "Sun Gemini Music HD",
+    "logo": "https://sund-images.sunnxt.com/194393/1000x1000_SunGeminiMusicHD_194393_e6900337-344d-45c5-932a-47795bd3b2e8.png",
+    "group": "Music",
+    "language": "Telugu"
+  },
+  {
+    "id": "192537",
+    "name": "Sun Gemini Movies HD",
+    "logo": "https://sund-images.sunnxt.com/192537/1000x1000_SunGeminiMoviesHD_192537_acb5d2e8-ab2c-464a-a004-e0e09e7de02d.png",
+    "group": "Entertainment",
+    "language": "Telugu"
+  },
+  {
+    "id": "194392",
+    "name": "Sun Gemini HD",
+    "logo": "https://sund-images.sunnxt.com/194392/1000x1000_SunGeminiHD_194392_7cf12398-9a75-48a1-b707-b3c4da0564e9.png",
+    "group": "Entertainment",
+    "language": "Telugu"
+  },
+  {
+    "id": "195490",
+    "name": "Sun Gemini HD - Dolby Vision",
+    "logo": "https://sund-images.sunnxt.com/195490/1000x1000_SunGeminiHDDolbyVision_195490_e1f1865f-d8c6-496f-b891-389d773f6a06.png",
+    "group": "Entertainment",
+    "language": "Telugu"
+  },
+  {
+    "id": "202221",
+    "name": "Public TV",
+    "logo": "https://sund-images.sunnxt.com/202221/1000x1000_PublicTV_202221_ce12a88f-7c3d-4cb5-b5bd-16d8ef656b9b.png",
+    "group": "News",
+    "language": "Kannada"
+  },
+  {
+    "id": "200730",
+    "name": "TV9 Kannada",
+    "logo": "https://sund-images.sunnxt.com/200730/1000x1000_TV9Kannada_200730_bd1299b5-b729-4afd-8ae4-5f1fc427dae1.png",
+    "group": "News",
+    "language": "Kannada"
+  },
+  {
+    "id": "193239",
+    "name": "Sun Udaya",
+    "logo": "https://sund-images.sunnxt.com/193239/1000x1000_SunUdaya_193239_08fe1552-ee64-49c4-83b1-88ba568c83ff.png",
+    "group": "Entertainment",
+    "language": "Kannada"
+  },
+  {
+    "id": "194347",
+    "name": "Chintu TV",
+    "logo": "https://sund-images.sunnxt.com/194347/1000x1000_ChintuTV_194347_c99f2cf8-2fe2-4cf8-b1d2-44711cd47bde.png",
+    "group": "Kids",
+    "language": "Kannada"
+  },
+  {
+    "id": "194400",
+    "name": "Sun Udaya Comedy",
+    "logo": "https://sund-images.sunnxt.com/194400/1000x1000_SunUdayaComedy_194400_4b0e9948-7800-4c3c-a8cd-5983c90fe2d9.png",
+    "group": "Comedy",
+    "language": "Kannada"
+  },
+  {
+    "id": "194401",
+    "name": "Sun Udaya Music",
+    "logo": "https://sund-images.sunnxt.com/194401/1000x1000_SunUdayaMusic_194401_934e5ad8-3b9d-4bb7-81e9-d1c60b77204e.png",
+    "group": "Music",
+    "language": "Kannada"
+  },
+  {
+    "id": "194386",
+    "name": "Sun Udaya Movies",
+    "logo": "https://sund-images.sunnxt.com/194386/1000x1000_SunUdayaMovies_194386_b058b4b3-6f1d-4027-8fd3-dcee494dfe85.png",
+    "group": "Entertainment",
+    "language": "Kannada"
+  },
+  {
+    "id": "194399",
+    "name": "Sun Udaya HD",
+    "logo": "https://sund-images.sunnxt.com/194399/1000x1000_SunUdayaHD_194399_43952202-9d3c-4384-86a9-0fae88455051.png",
+    "group": "Entertainment",
+    "language": "Kannada"
+  },
+  {
+    "id": "194411",
+    "name": "Sun Udaya HD - Dolby Vision",
+    "logo": "https://sund-images.sunnxt.com/194411/1000x1000_SunUdayaHDDolbyVision_194411_b4f09a09-01b8-42d4-96d7-ef930262ec01.png",
+    "group": "Entertainment",
+    "language": "Kannada"
+  }
+]
