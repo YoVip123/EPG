@@ -23,17 +23,17 @@ Free XMLTV EPGs for Indian IPTV & OTT providers.
 <!-- EPG_STATUS_START -->
 | Provider | Last Updated | Size (GZ) | Status | XML.GZ |
 |----------|--------------|-----------|:------:|--------|
-| **All-In-One (Combined)** | 5h ago | 28.4 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/allinone.xml.gz) |
-| **Airtel** | 5h ago | 4.4 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Airtelepg.xml.gz) |
-| **Dish TV** | 4h ago | 1.3 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/dishtvEPG.xml.gz) |
-| **GTPL** | 5h ago | 4.2 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/GTPL.xml.gz) |
-| **JioTV** | 4h ago | 12.9 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/jio.xml.gz) |
-| **Sun NXT** | 4h ago | 113 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/sunnxt.xml.gz) |
-| **Tata Play** | 4h ago | 7.3 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata.xml.gz) |
-| **Tata Play (7-Day V2)** | 5h ago | 108 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata7dayV2.xml.gz) |
-| **ZEE5** | 5h ago | 2.7 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Zee5.xml.gz) |
+| **All-In-One (Combined)** | 12h ago | 28.4 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/allinone.xml.gz) |
+| **Airtel** | 12h ago | 4.4 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Airtelepg.xml.gz) |
+| **Dish TV** | 11h ago | 1.3 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/dishtvEPG.xml.gz) |
+| **GTPL** | 12h ago | 4.2 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/GTPL.xml.gz) |
+| **JioTV** | 11h ago | 12.9 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/jio.xml.gz) |
+| **Sun NXT** | 11h ago | 113 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/sunnxt.xml.gz) |
+| **Tata Play** | 11h ago | 7.3 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata.xml.gz) |
+| **Tata Play (7-Day V2)** | 12h ago | 108 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata7dayV2.xml.gz) |
+| **ZEE5** | 12h ago | 2.7 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Zee5.xml.gz) |
 
-_Status last checked: 2026-12-04 16:44 UTC_
+_Status last checked: 2026-12-04 23:41 UTC_
 <!-- EPG_STATUS_END -->
 
 **Status Legend**
