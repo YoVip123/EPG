@@ -29,12 +29,12 @@ Free XMLTV EPGs for Indian IPTV & OTT providers.
 | **GTPL** | 10h ago | 5.6 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/GTPL.xml.gz) |
 | **JioTV** | 9h ago | 12.9 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/jio.xml.gz) |
 | **Sun NXT** | 10h ago | 112 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/sunnxt.xml.gz) |
-| **Tata Play** | 9h ago | 7.3 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata.xml.gz) |
+| **Tata Play** | 10h ago | 7.3 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata.xml.gz) |
 | **Tata Play (7-Day V2)** | 1d ago | 110 KB | 🔴 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata7dayV2.xml.gz) |
 | **ZEE5** | 10h ago | 2.8 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Zee5.xml.gz) |
-| **PIONEER DIGITAL TV** | N/A | Missing | 🔴 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/PioneerTv.xml.gz) |
+| **PIONEER DIGITAL TV** | 2m ago | 125 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/PioneerTv.xml.gz) |
 
-_Status last checked: 2026-12-17 13:34 UTC_
+_Status last checked: 2026-12-17 13:42 UTC_
 <!-- EPG_STATUS_END -->
 
 **Status Legend**
