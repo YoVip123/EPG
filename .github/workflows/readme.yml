@@ -6,7 +6,7 @@ on:
       - main
     paths:
       - '*.xml.gz'
-      - 'MAINPY/readme.py'
+      - 'MAINPY/status.py'
   schedule:
     # Runs every hour to keep "time ago" and 🔴 outdated status accurate
     - cron: '0 * * * *'
@@ -31,7 +31,7 @@ jobs:
           python-version: '3.11'
 
       - name: Update README status table
-        run: python MAINPY/readme.py
+        run: python MAINPY/status.py
 
       - name: Commit and push updated README
         run: |
