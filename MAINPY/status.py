@@ -17,6 +17,7 @@ PROVIDERS = [
     ("Tata Play (7-Day V2)", "tata7dayV2.xml.gz"),
     ("ZEE5", "Zee5.xml.gz"),
     ("PIONEER DIGITAL TV", "PioneerTv.xml.gz"),
+    ("EKTV", "EKTVEpg.xml.gz"),
 ]
 
 def format_size(size_bytes):
