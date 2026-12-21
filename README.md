@@ -32,10 +32,10 @@ Free XMLTV EPGs for Indian IPTV & OTT providers.
 | **Tata Play** | 9h ago | 7.4 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata.xml.gz) |
 | **Tata Play (7-Day V2)** | 9h ago | 112 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata7dayV2.xml.gz) |
 | **ZEE5** | 9h ago | 2.9 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Zee5.xml.gz) |
-| **PIONEER DIGITAL TV** | 10m ago | 119 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/PioneerTv.xml.gz) |
-| **EKTV** | N/A | Missing | 🔴 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/EKTVEpg.xml.gz) |
+| **PIONEER DIGITAL TV** | 13m ago | 119 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/PioneerTv.xml.gz) |
+| **EKTV** | 9m ago | 362 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Ektv.xml.gz) |
 
-_Status last checked: 2026-12-21 12:01 UTC_
+_Status last checked: 2026-12-21 12:03 UTC_
 <!-- EPG_STATUS_END -->
 
 **Status Legend**
