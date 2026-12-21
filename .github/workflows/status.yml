@@ -8,12 +8,15 @@ on:
       - '*.xml.gz'
       - 'MAINPY/status.py'
   schedule:
-    # Runs every hour to keep "time ago" and 🔴 outdated status accurate
     - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-epg-readme
+  cancel-in-progress: false
 
 jobs:
   update-readme:
@@ -22,7 +25,6 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          # Required so git log can read exact last-modified timestamps for every file
           fetch-depth: 0
 
       - name: Set up Python
@@ -38,4 +40,16 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add README.md
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update EPG status and timestamps [skip ci]" && git push)
+          if git diff --staged --quiet; then
+            echo "No README changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: update EPG status and timestamps [skip ci]"
+
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            git pull --rebase --autostash
+          done
+          git push
