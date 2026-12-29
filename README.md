@@ -23,19 +23,19 @@ Free XMLTV EPGs for Indian IPTV & OTT providers.
 <!-- EPG_STATUS_START -->
 | Provider | Last Updated | Size (GZ) | Status | XML.GZ |
 |----------|--------------|-----------|:------:|--------|
-| **All-In-One (Combined)** | 1d ago | 28.9 MB | 🔴 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/allinone.xml.gz) |
-| **Airtel** | 1d ago | 4.5 MB | 🔴 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Airtelepg.xml.gz) |
-| **Dish TV** | 1d ago | 1.3 MB | 🔴 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/dishtvEPG.xml.gz) |
-| **GTPL** | 1d ago | 6.9 MB | 🔴 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/GTPL.xml.gz) |
-| **JioTV** | 23h ago | 12.9 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/jio.xml.gz) |
-| **Sun NXT** | 1d ago | 110 KB | 🔴 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/sunnxt.xml.gz) |
-| **Tata Play** | 1d ago | 7.2 MB | 🔴 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata.xml.gz) |
-| **Tata Play (7-Day V2)** | 1d ago | 114 KB | 🔴 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata7dayV2.xml.gz) |
-| **ZEE5** | 1d ago | 2.8 MB | 🔴 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Zee5.xml.gz) |
-| **PIONEER DIGITAL TV** | 36m ago | 114 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/PioneerTv.xml.gz) |
-| **EKTV** | 1h ago | 384 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Ektv.xml.gz) |
+| **All-In-One (Combined)** | 7h ago | 28.6 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/allinone.xml.gz) |
+| **Airtel** | 7h ago | 4.5 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Airtelepg.xml.gz) |
+| **Dish TV** | 6h ago | 1.3 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/dishtvEPG.xml.gz) |
+| **GTPL** | 7h ago | 6.9 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/GTPL.xml.gz) |
+| **JioTV** | 6h ago | 12.9 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/jio.xml.gz) |
+| **Sun NXT** | 6h ago | 113 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/sunnxt.xml.gz) |
+| **Tata Play** | 6h ago | 7.2 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata.xml.gz) |
+| **Tata Play (7-Day V2)** | 7h ago | 110 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/tata7dayV2.xml.gz) |
+| **ZEE5** | 7h ago | 2.8 MB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Zee5.xml.gz) |
+| **PIONEER DIGITAL TV** | 1h ago | 118 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/PioneerTv.xml.gz) |
+| **EKTV** | 1h ago | 364 KB | 🟢 | [GZ](https://raw.githubusercontent.com/YoVip123/EPG/main/Ektv.xml.gz) |
 
-_Status last checked: 2026-12-29 03:20 UTC_
+_Status last checked: 2026-12-29 11:52 UTC_
 <!-- EPG_STATUS_END -->
 
 **Status Legend**
